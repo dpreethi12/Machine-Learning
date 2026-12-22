@@ -1,0 +1,36 @@
+Feature engineering is the process of using domain knowledge to extract features raw data. These features can be used to improve the performance of machine learning algorithms.
+
+Feature Engineering:
+-Feature Transformation
+    -Missing value imputation
+    -Handling Categorical Features
+    -Outlier Detection
+    -Feature Scaling
+-Feature Construction
+-Feature Selection
+-Feature Extraction
+
+
+FEATURE SCALING:
+
+Feature Scaling is a technique to standardize the independent features present in the data in a fixed range.
+we need to standardize the data because some algorithms like KNN doesn't perform well on raw data
+
+Types:
+-Standardization / Z-score normalization
+    Standardization (also called Z-score scaling) is a feature-scaling technique that rescales numerical features so they have a mean of 0 and a standard deviation of 1
+
+-Normalization
+    Normalization in machine learning rescales numerical features (or hidden activations) onto a consistent range or distribution so no single variable dominates training
+
+    -MinMax Scaling - WHEN WE KNOW MIN AND MAX VALUES IN THE DATA
+    -Mean normalization
+    -Max absolute Scaling - FOR SPARSE DATA
+    -Robust Scaling - WHEN THERE ARE MANY OUTLIERS
+
+
+HANDLING/ENCODING CATEGORICAL FEATURES:
+
+-ordinal encoding: when input data is ordinal but output feature is nominal
+-one hot encoding: when input data is nominal
+-label encoding: output feature is categorical

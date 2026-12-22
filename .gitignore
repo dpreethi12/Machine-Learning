@@ -1,0 +1,15 @@
+
+# Ignore all YAML files
+*.yml
+*.yaml
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore Jupyter checkpoint folders
+.ipynb_checkpoints/
+
+# Ignore virtual environments
+venv/
+env/
