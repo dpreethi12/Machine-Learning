@@ -1,0 +1,33 @@
+we use this function transformers to project the data as normal distribution as much as possible
+
+sklearn contains three types of transformers:
+-Function Transformer
+    -Log Transformer
+    -Reciprocal
+    -square/square root
+    -custom
+-Power Transformer
+    -Box-cox 
+    -Yeo-Johnson
+-Quantile Transformer
+
+How to find if data is normal?
+1. sns.distplot
+2. pd.skew() == 0
+3. QQ plot
+
+
+LOG TRANSFORMER:
+-log of values
+- it is used for non negative values
+- used for right skewed data
+
+RECIPROCAL TRANSFORMER:
+-reciprocal of values
+
+SQUARE TRANSFORMER:
+- used for left skewed data
+- square of the values
+
+SQUARE ROOT TRANSFORMER:
+- square root of values
