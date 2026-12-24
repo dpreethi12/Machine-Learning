@@ -1,5 +1,7 @@
 we use this function transformers to project the data as normal distribution as much as possible
 
+Use Tranformations when the algorithms you use depend on normal distributed data
+
 sklearn contains three types of transformers:
 -Function Transformer
     -Log Transformer
