@@ -1,0 +1,15 @@
+techniques to convert numerical data to categorical data:
+
+- Discretization/Binning :
+    It is the process of transforming continuous variables into discrete variables by creating a set of contiguous intervals that span the range of the variable's values
+
+Types of Binning:
+    -unsupervised:
+        -Equal width(uniform)
+        -Equal frequency(quantile)
+        -KMeans Binning
+    -supervised:
+        -Decision Tree Binning
+    -custom Binning
+
+- Binarization
